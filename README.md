@@ -3,7 +3,7 @@
 A database design project on automated license plate readers (ALPRs) in California, built from real public data.
 
 **CS 325: Database Design, Cal Poly Humboldt, Fall 2026**
-Carla Esparza, Kathleen Quinn, Brynna Robbins
+Carla Esparza
 
 ## The question
 
