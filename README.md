@@ -3,7 +3,7 @@
 A database design project on automated license plate readers (ALPRs) in California, built from real public data.
 
 **CS 325: Database Design, Cal Poly Humboldt, Fall 2026**
-Carla Esparza
+Team project with Kathleen Quinn and Brynna Robbins. Carla Esparza led the project's data work: built the full pipeline in this repo (cleaning, geolocation, county analysis, search-record review) and the populate script.
 
 ## The question
 
