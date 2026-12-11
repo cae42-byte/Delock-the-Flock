@@ -1,0 +1,21 @@
+record_num,license_plate,scan_time,vehicle_make,vehicle_color,image_link,verification_status,record_type,map_node_num,agency_num
+R0000001,8JDM498,2025-07-30 01:54,Ford,black,https://example.com/scans/R0000001.jpg,verified,other,12894247747,A0241
+R0000002,6ZGW224,2024-06-21 21:33,Nissan,white,https://example.com/scans/R0000002.jpg,pending,speeding,12894247747,A0241
+R0000003,4VFS512,2024-06-19 17:56,Chevrolet,black,https://example.com/scans/R0000003.jpg,pending,other,13148569035,A0262
+R0000004,5YVW593,2026-05-15 06:08,Honda,red,https://example.com/scans/R0000004.jpg,verified,theft,14021377001,A0247
+R0000005,9ZDE377,2024-06-07 15:47,Tesla,black,https://example.com/scans/R0000005.jpg,pending,other,13040459680,A0263
+R0000006,5VMZ417,2025-07-02 08:35,Toyota,red,https://example.com/scans/R0000006.jpg,pending,speeding,13040459660,A0263
+R0000007,9PTF632,2025-05-30 03:19,Tesla,gray,https://example.com/scans/R0000007.jpg,pending,immigration,13409885564,A0278
+R0000008,8XWZ215,2024-09-17 02:56,Toyota,black,https://example.com/scans/R0000008.jpg,disputed,other,14104300426,A0257
+R0000009,8LSG113,2025-12-01 04:45,Ford,red,https://example.com/scans/R0000009.jpg,verified,theft,14021377001,A0282
+R0000010,1ZXG486,2026-02-19 08:38,Ford,black,https://example.com/scans/R0000010.jpg,pending,immigration,12894247747,A0262
+R0000011,3DWS168,2026-09-16 06:03,Subaru,blue,https://example.com/scans/R0000011.jpg,verified,speeding,14084919501,A0263
+R0000012,2NXZ295,2024-11-14 07:19,Nissan,white,https://example.com/scans/R0000012.jpg,verified,speeding,12464835546,A0288
+R0000013,6AEE497,2026-07-25 17:58,Tesla,red,https://example.com/scans/R0000013.jpg,pending,speeding,13040459678,A0259
+R0000014,4TLH914,2024-07-23 15:10,Chevrolet,blue,https://example.com/scans/R0000014.jpg,pending,theft,14250413867,A0262
+R0000015,6TUH901,2024-09-29 01:49,Ford,red,https://example.com/scans/R0000015.jpg,pending,immigration,13040459678,A0263
+R0000016,1HDA995,2025-10-22 15:11,Nissan,silver,https://example.com/scans/R0000016.jpg,verified,speeding,12894247747,A0280
+R0000017,1LVS870,2026-06-08 04:45,Subaru,silver,https://example.com/scans/R0000017.jpg,verified,speeding,13148569035,A0247
+R0000018,1MAE860,2026-07-02 09:27,Honda,silver,https://example.com/scans/R0000018.jpg,verified,immigration,12464835546,A0247
+R0000019,1PAH938,2026-02-19 23:26,Honda,gray,https://example.com/scans/R0000019.jpg,disputed,theft,12981355677,A0282
+R0000020,3HCU255,2024-06-23 21:38,Ford,black,https://example.com/scans/R0000020.jpg,verified,speeding,13040459660,A0263

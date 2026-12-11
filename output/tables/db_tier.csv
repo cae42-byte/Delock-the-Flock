@@ -1,0 +1,5 @@
+tier_name,monthly_price,query_scope,max_jurisdiction
+f,0.0,own plate,1
+1,4.99,own plate,1
+2,14.99,flagged,3
+3,49.99,full database,10

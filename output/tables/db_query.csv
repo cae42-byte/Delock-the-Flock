@@ -1,0 +1,21 @@
+query_num,query_time,query_type,stated_reason,case_number,search_scope,record_status,client_id
+Q0000001,2024-07-18 06:49,alert check,pc 187 dhs pd,,statewide,verified,C024
+Q0000002,2025-03-08 02:18,plate lookup,Child predator,,national,pending,C026
+Q0000003,2025-03-30 23:01,alert check,Stonegarden,,national,verified,C002
+Q0000004,2025-09-18 05:38,plate lookup,Dhs attempt murder,,national,disputed,C024
+Q0000005,2025-05-13 18:11,plate lookup,Home Deport ORC,Colma PD C25-0509-02,national,verified,C004
+Q0000006,2025-05-14 01:44,plate lookup,stonegarden,,national,verified,C011
+Q0000007,2024-06-04 22:38,bulk export,STONEGARDEN,,national,verified,C003
+Q0000008,2024-07-13 05:28,alert check,DHS 187 - No File,,national,pending,C005
+Q0000009,2025-04-23 19:00,plate lookup,stonegarden interdiction log 192,,national,verified,C015
+Q0000010,2022-05-05 18:45,alert check,FBI Guardian 822876_LA,,local,pending,C014
+Q0000011,2025-03-20 18:57,alert check,inv,dhs 487 gun sus veh,national,verified,C011
+Q0000012,2024-07-13 05:03,plate lookup,DHS Homicide,,national,verified,C014
+Q0000013,2025-04-18 08:01,plate lookup,amber alert veh AOD to DHS,#o25108002,national,pending,C013
+Q0000014,2025-04-23 03:47,bulk export,ICE case,,national,pending,C018
+Q0000015,2025-06-03 18:08,alert check,guardian invest,rfi 919,national,verified,C019
+Q0000016,2025-02-03 00:51,alert check,Immigration Protest,,local,verified,C012
+Q0000017,2025-04-29 17:40,plate lookup,Guardian Invest.,rfi 788,national,verified,C023
+Q0000018,2025-04-29 19:57,bulk export,207 DHS,,national,verified,C020
+Q0000019,2025-04-18 06:51,plate lookup,DHS amber alert,,national,verified,C015
+Q0000020,2025-03-30 21:55,alert check,Cbp,,national,pending,C004

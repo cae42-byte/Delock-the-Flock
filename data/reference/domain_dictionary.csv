@@ -1,0 +1,91 @@
+table_name,column_name,key,physical_domain,logical_domain,null_ok,data_source,source_file,source_column,change_note
+law_enforcement_agency,agency_num,PK,char(5),our own agency ID from the cleaned Atlas agencies table,no,real,agencies,agency_id,size set by the fits check: change if real IDs are longer
+law_enforcement_agency,agency_name,,varchar2(80),official agency name,no,real,agencies,agency_name,was varchar2(15): real names run up to about 60 characters
+law_enforcement_agency,agency_state,,char(2),two-letter state code; 'CA' for all current data,no,real (constant),,,
+law_agency_phone,agency_num,PK/FK,char(5),must match law_enforcement_agency.agency_num,no,made up,,,FK copies the parent's exact type
+law_agency_phone,agency_phone,PK,varchar2(15),phone number stored as text (example 707-555-0101),no,made up,,,was char(11): 707-555-0101 is 12 characters
+location,loc_id,PK,char(4),generated ID: L + 3 digits (example L001),no,made up (generated),,,size added (was missing)
+location,city_name,,varchar2(40),Census city or town name; 'Unincorporated' when outside any city,no,real,cams,city,was varchar2(15): Rancho Cucamonga is 16
+location,county_name,,varchar2(30),one of California's 58 counties (example Humboldt County),no,real,cams,county_name,was varchar2(15): San Bernardino County is 21
+location,state,,char(2),two-letter state code; 'CA',no,real (constant),,,
+location,land_area,,"number(8,1)",county land area in square miles; greater than 0,yes,real,county,land_sq_mi,decimal works in Oracle but number is the course standard
+camera,map_node_num,PK,varchar2(12),OpenStreetMap node ID; digits only; no math done on it,no,real,cams,osm_id,was char(8): real IDs are up to 11 digits
+camera,latitude,,"number(9,6)",between -90 and 90 (California is about 32.5 to 42.0),no,real,cams,lat,"was decimal(9,3): 3 decimals is only about 110 m accurate"
+camera,longitude,,"number(9,6)",between -180 and 180 (California is about -124.5 to -114.1),no,real,cams,lon,"was decimal(9,3)"
+camera,manufacturer,,varchar2(40),cleaned company name (example Flock Safety); null when unknown,yes,real,cams,manufacturer_clean,was varchar2(15)
+camera,operator,,varchar2(100),operator name exactly as the map lists it; null when unlisted,yes,real,cams,operator,was varchar2(15): real operator names are long
+camera,direction,,varchar2(60),compass degrees 0 to 359 as the map lists them; several directions are separated by ; (example 120;300),yes,real,cams,direction,was varchar2(n): the longest real value is about 55 characters
+camera,mount,,varchar2(20),"what it is mounted on, as the map lists it: 'pole', 'street_lamp', 'traffic_signals', 'post', 'wall'; null when not tagged",yes,real,raw,camera:mount,"NOW REAL (from the raw map file); was varchar(2) with check ('wall','pole','ground'), which would reject most real values"
+camera,zone,,varchar2(20),"area type as the map lists it: 'traffic', 'town', 'street', 'public', 'parking', 'entrance'",yes,real,cams,zone,"NOW REAL; was varchar(2) with check ('parkinglot','road','business'), which would reject every real value"
+camera,date_mapped,,date,date the camera was first added to the map,yes,made up,,,renamed from date (Oracle reserved word)
+camera,record_status,,varchar2(10),"one of 'active', 'removed'",no,made up,,,renamed from record; size added
+camera,agency_num,FK,char(5),agency that operates it; null when the operator is unknown (rule 11),yes,partly real (match operator to agency),,,FK copies the parent's exact type
+camera,loc_id,FK,char(4),location the camera sits in,no,real (from city + county),,,
+plate_scan,record_num,PK,char(8),generated ID: R + 7 digits,no,made up,,,size added
+plate_scan,license_plate,,varchar2(8),plate text; California plates are up to 7 characters,no,made up,,,was varchar2(7): 8 leaves room for out-of-state plates
+plate_scan,scan_time,,date,date and time of the scan,no,made up,,,was time: Oracle has no time type; date stores the time too
+plate_scan,vehicle_make,,varchar2(20),vehicle brand (example Toyota),yes,made up,,,
+plate_scan,vehicle_color,,varchar2(15),vehicle color (example silver),yes,made up,,,
+plate_scan,image_link,,varchar2(300),URL of the scan image,yes,made up,,,was in the relation structure but missing from the SQL page
+plate_scan,verification_status,,varchar2(10),"one of 'pending', 'verified', 'disputed'",no,made up,,,was char(1) y/n: rule 7 needs 'disputed'; now matches the other tables
+plate_scan,agency_num,FK,char(5),agency that created the record (rule 9),no,made up,,,NEW: replaces the Law_enf_plate table (decision 1)
+plate_scan,loc_id,FK,char(4),location where the scan happened,no,made up,,,
+client,client_id,PK,char(4),generated ID: C + 3 digits,no,made up,,,size added
+client,cl_date_joined,,date,date the account was created,no,made up,,,
+client,client_type,,varchar2(10),"one of 'individual', 'company' (rule 6); says which subtype table the client is in",no,made up,,,size added
+client,username,,varchar2(30),login name; unique,no,made up,,,was char(n): usernames vary in length
+client,drivers_license,,varchar2(15),license number for ID verification (rule 2); unique,no,made up,,,NEW: needed for rules 2 and 3 (decision 6)
+client,free_trial_used,,char(1),'Y' or 'N'; one free trial per license (rule 3),no,made up,,,NEW: needed for rule 3 (decision 6)
+client,sub_num,FK,char(4),the client's one subscription (rule 4); unique,no,made up,,,unique makes it 1:1
+individual_client,client_id,PK/FK,char(4),must match client.client_id where client_type = 'individual',no,made up,,,subtype table (decision 3)
+individual_client,client_fname,,varchar2(30),first name,no,made up,,,was varchar2(15)
+individual_client,client_lname,,varchar2(30),last name,no,made up,,,was varchar2(15)
+company_client,client_id,PK/FK,char(4),must match client.client_id where client_type = 'company',no,made up,,,subtype table (decision 3)
+company_client,cl_org_name,,varchar2(80),organization name (example a news outlet or law firm),no,made up,,,was varchar2(15)
+client_email,client_id,PK/FK,char(4),must match client.client_id,no,made up,,,
+client_email,client_email,PK,varchar2(80),email address; must contain @,no,made up,,,was varchar2(20)
+client_phone,client_id,PK/FK,char(4),must match client.client_id,no,made up,,,
+client_phone,client_phone,PK,varchar2(15),phone number stored as text,no,made up,,,was char(11)
+subscription,sub_num,PK,char(4),generated ID: S + 3 digits,no,made up,,,size added
+subscription,start_date,,date,date the subscription began,no,made up,,,
+subscription,renewal_date,,date,next renewal date; after start_date,yes,made up,,,
+subscription,end_date,,date,date it ended; null while still active,yes,made up,,,
+subscription,tier_name,FK,char(1),"which tier: 'f', '1', '2' or '3'",no,made up,,,check typo fixed (tier_name was written twice)
+tier,tier_name,PK,char(1),"'f' = free trial, '1' = own plate, '2' = flagged data, '3' = full database (rule 1)",no,made up,,,new entity: add Tier to the ERD (decision 4)
+tier,monthly_price,,"number(6,2)",dollars per month; 0 or more (free trial = 0),no,made up,,,
+tier,query_scope,,varchar2(20),"what the tier can search: 'own plate', 'flagged', 'full database'",no,made up,,,size added
+tier,max_jurisdiction,,number(3),most counties the client can monitor at once (rule 5); 1 or more,no,made up,,,type added
+jurisdiction,sub_num,PK/FK,char(4),must match subscription.sub_num,no,made up,,,
+jurisdiction,jurisdiction,PK,varchar2(30),a California county name being monitored,no,real (county names),cams,county_name,type added
+query,query_num,PK,char(8),generated ID: Q + 7 digits (rule 10),no,made up,,,
+query,query_time,,date,date and time the search ran,no,real (from audit logs),imm,search_time_utc,renamed from time
+query,query_type,,varchar2(20),"one of 'plate lookup', 'bulk export', 'alert check'",no,made up,,,renamed from type
+query,stated_reason,,varchar2(200),free-text reason typed for the search (rule 13),yes,real (from audit logs),imm,reason,size added; the longest real reason is about 51 characters
+query,case_number,,varchar2(30),case number if one was given; null allowed (about 95% of real searches have none),yes,real (from audit logs),imm,case_number,answers the null?? note: yes it can be null
+query,search_scope,,varchar2(20),"one of 'local', 'statewide', 'national'",no,made up,,,
+query,record_status,,varchar2(10),"one of 'pending', 'verified', 'disputed'",no,made up,,,
+query,client_id,FK,char(4),client who made the query (rule 14),no,made up,,,type added
+query_plate,record_num,PK/FK,char(8),must match plate_scan.record_num,no,made up,,,
+query_plate,query_num,PK/FK,char(8),must match query.query_num,no,made up,,,
+camera_query,map_node_num,PK/FK,varchar2(12),must match camera.map_node_num,no,real (camera IDs),cams,osm_id,type added
+camera_query,query_num,PK/FK,char(8),must match query.query_num,no,made up,,,type added
+audit_log,log_entry_num,PK,char(10),generated ID: A + 9 digits,no,made up,,,type added
+audit_log,action_type,,varchar2(20),"one of 'search', 'export', 'alert', 'login'",no,made up,,,renamed from type
+audit_log,action_time,,date,date and time of the action,no,made up,,,renamed from time
+audit_log,details,,varchar2(400),free-text description of what happened,yes,made up,,,type added
+audit_log,query_num,FK,char(8),query this entry belongs to (rule 17); not unique,no,made up,,,unique removed: one query can have several entries (decision 2)
+sighting,sighting_num,PK,char(8),generated ID: G + 7 digits,no,made up,,,size added
+sighting,submitted_time,,date,date and time submitted,no,made up,,,was time: Oracle has no time type
+sighting,latitude,,"number(9,6)",between -90 and 90,no,made up (realistic CA values),cams,lat,"was decimal(9,3)"
+sighting,longitude,,"number(9,6)",between -180 and 180,no,made up (realistic CA values),cams,lon,"was decimal(9,3)"
+sighting,description,,varchar2(400),what the client saw,yes,made up,,,type added
+sighting,verification_status,,varchar2(10),"one of 'pending', 'verified', 'disputed' (rule 19)",no,made up,,,type added
+sighting,date_viewed,,date,null until an employee reviews it,yes,made up,,,
+sighting,map_node_num,FK,varchar2(12),camera the sighting is about (rule 18),no,real (camera IDs),cams,osm_id,matches camera.map_node_num
+sighting,empl_num,FK,char(4),employee who reviewed it; null while pending,yes,made up,,,
+sighting,client_id,FK,char(4),client who submitted it (rule 18),no,made up,,,NEW: needed for rule 18 (decision 5)
+employee,empl_num,PK,char(4),generated ID: E + 3 digits,no,made up,,,size added
+employee,empl_fname,,varchar2(30),employee first name,no,made up,,,was varchar2(15)
+employee,empl_lname,,varchar2(30),employee last name,no,made up,,,was varchar2(15)
+employee,hiredate,,date,date hired,no,made up,,,
+employee,role,,varchar2(20),"one of 'reviewer', 'analyst', 'admin'",no,made up,,,

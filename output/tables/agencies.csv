@@ -1,0 +1,509 @@
+agency_id,agency_name,agency_type,jurisdiction_type,city,county_name
+1,Fremont Police Department,Police,Municipal,Fremont,Alamdea County
+2,Alameda County District Attorney's Office,District Attorney,County,Oakland,Alameda County
+3,Alameda County Sheriff's Office,Sheriff,County,Oakland,Alameda County
+4,Alameda Police Department,Police,Municipal,Alameda,Alameda County
+5,Albany Police Department,Police,Municipal,Albany,Alameda County
+6,BART Police,Police,Transit,Oakland,Alameda County
+7,Bay Area Rapid Transit Police Department,Police,Regional,Oakland,Alameda County
+8,Berkeley Police Department,Police,Municipal,Berkeley,Alameda County
+9,"California State University, East Bay University Police",Police,University,Hayward,Alameda County
+10,Dublin Police Department,Police,Municipal,Dublin,Alameda County
+11,Emeryville Police Department,Police,Municipal,Emeryville,Alameda County
+12,Fremont Police Department,Police,Municipal,Fremont,Alameda County
+13,Hayward Police Department,Police,Municipal,Hayward,Alameda County
+14,Livermore Police Department,Police,Municipal,Livermore,Alameda County
+15,Newark Police Department,Police,Municipal,Newark,Alameda County
+16,Oakland Police Departmen,Police,Municipal,Oakland,Alameda County
+17,Oakland Police Department,Police,Municipal,Oakland,Alameda County
+18,Piedmont Police Department,Police,Municipal,Piedmont,Alameda County
+19,Pleasanton Police Department,Police,Municipal,Pleasanton,Alameda County
+20,San Leandro Police Department,Police,Municipal,San Leandro,Alameda County
+21,Union City Police Department,Police,Municipal,Union City,Alameda County
+22,University of California Berkeley Police Department,Police,University,Berkeley,Alameda County
+23,Alpine County Sheriff's Department,Sheriff,County,Markleeville,Alpine County
+24,Butte County Sheriff's Department,Sheriff,County,Oroville,Butte County
+25,Chico Police Department,Police,Municipal,Chico,Butte County
+26,Chico State University Police,Police,University,Chico,Butte County
+27,Oroville Police Department,Police,Municipal,Oroville,Butte County
+28,Angels Camp Police Department,Police,Municipal,Angels Camp,Calaveras County
+29,Calaveras County Sheriff's Office,Sheriff,County,San Andreas,Calaveras County
+30,Williams Police Department,Police,Municipal,Williams,Colusa County
+31,Albany Police Department,Police,Municipal,Albany,Contra Costa County
+32,Antioch Police Department,Police,Municipal,Antioch,Contra Costa County
+33,Brentwood Police Department,Police,Municipal,Brentwood,Contra Costa County
+34,Clayton Police Department,Police,Municipal,Clayton,Contra Costa County
+35,Concord Police Department,Police,Municipal,Concord,Contra Costa County
+36,Contra Costa County Sheriff's Department,Sheriff,County,Martinez,Contra Costa County
+37,Contra Costa County Sheriff's Department - Discovery Bay,Sheriff,Municipal,Discovery Bay,Contra Costa County
+38,Contra Costa County Sheriff's Department - Valley Station,Sheriff,Municipal,Alamo,Contra Costa County
+39,Danville Police Department,Police,Municipal,Danville,Contra Costa County
+40,East Bay Regional Park District PD,Police,Municipal,Castro Valley,Contra Costa County
+41,El Cerrito Police Department,Police,Municipal,El Cerrito,Contra Costa County
+42,Hercules Police Department,Police,Municipal,Hercules,Contra Costa County
+43,Kensington Police Department,Police,Municipal,Kensington,Contra Costa County
+44,Lafayette Police Department,Police,Municipal,Lafayette,Contra Costa County
+45,Martinez Police Department,Police,Municipal,Martinez,Contra Costa County
+46,Moraga Police Department,Police,Municipal,Moraga,Contra Costa County
+47,Oakley Police Department,Police,Municipal,Oakley,Contra Costa County
+48,Orinda Police Department,Police,Municipal,Orinda,Contra Costa County
+49,Pinole Police Department,Police,Municipal,Pinole,Contra Costa County
+50,Pittsburg Police Department,Police,Municipal,Pittsburg,Contra Costa County
+51,Pleasant Hill Police Department,Police,Municipal,Pleasant Hill,Contra Costa County
+52,Richmond Police Department,Police,Municipal,Richmond,Contra Costa County
+53,San Pablo Police Department,Police,Municipal,San Pablo,Contra Costa County
+54,San Ramon Police Department,Police,Municipal,San Ramon,Contra Costa County
+55,Walnut Creek Police Department,Police,Municipal,Walnut Creek,Contra Costa County
+56,Crescent City Police Department,Police,Municipal,Crescent City,Del Norte County
+57,El Dorado County District Attorney,District Attorney,County,Placerville,El Dorado County
+58,El Dorado County Sheriff's Office,Sheriff,County,Placerville,El Dorado County
+59,Placerville Police Department,Police,Municipal,Placerville,El Dorado County
+60,Shingle Springs Rancheria Tribal Police Department,Police,Tribal,Shingle Springs,El Dorado County
+61,South Lake Tahoe Police Department,Police,Municipal,South Lake Tahoe,El Dorado County
+62,"California State University, Fresno University Police Department",Police,University,Fresno,Fresno County
+63,Clovis Police Department,Police,Municipal,Clovis,Fresno County
+64,Coalinga Police Department,Police,Municipal,Coalinga,Fresno County
+65,Fresno County Sheriff's Office,Sheriff,County,Fresno,Fresno County
+66,Fresno Police Department,Police,Municipal,Fresno,Fresno County
+67,Orange Cove Police Department,Police,Municipal,Orange Cove,Fresno County
+68,Parlier Police Department,Police,Municipal,Parlier,Fresno County
+69,Reedley Police Department,Police,Municipal,Reedley,Fresno County
+70,Sanger Police Department,Police,Municipal,Sanger,Fresno County
+71,Selma Police Department,Police,Municipal,Selma,Fresno County
+72,Orland Police Department,Police,Municipal,Orland,Glenn County
+73,Arcata Police Department,Police,Municipal,Arcata,Humboldt County
+74,Bear River Band Police Department,Police,Tribal,Loleta,Humboldt County
+75,Hoopa Valley Tribal Police Department,Police,Tribal,Hoopa,Humboldt County
+76,Humboldt County Sheriff's Department,Sheriff,County,Eureka,Humboldt County
+77,Humboldt State University Police Department,Police,University,Arcata,Humboldt County
+78,Rio Dell Police Department,Police,Municipal,Rio Dell,Humboldt County
+79,Brawley Police Department,Police,Municipal,Brawley,Imperial County
+80,Calexico Police Department,Police,Municipal,Calexico,Imperial County
+81,El Centro Police Department,Police,Municipal,El Centro,Imperial County
+82,Imperial County Sheriff's Department,Sheriff,County,El Centro,Imperial County
+83,Imperial Police Department,Police,Municipal,Imperial,Imperial County
+84,Westmorland Police Department,Police,Municipal,Westmorland,Imperial County
+85,Bakersfield Police Department,Police,Municipal,Bakersfield,Kern County
+86,"California State University, Bakersfield Police Department",Police,University,Bakersfield,Kern County
+87,City of Wasco Police Department,Police,Municipal,City of Wasco,Kern County
+88,Delano Police Department,Police,Municipal,Delano,Kern County
+89,Kern County Sheriff's Department,Sheriff,County,Bakersfield,Kern County
+90,Ridgecrest Police Department,Police,Municipal,Ridgecrest,Kern County
+91,Shafter Police Department,Police,Municipal,Shafter,Kern County
+92,Taft Police Department,Police,Municipal,Taft,Kern County
+93,Tehachapi Police Department,Police,Municipal,Tehachapi,Kern County
+94,Avenal Police Department,Police,Municipal,Avenal,King County
+95,King County District Attorney's Office,District Attorney,County,Hanford,King County
+96,Hanford Police Department,Police,Municipal,Hanford,Kings County
+97,Kings County District Attorney's Office,District Attorney,County,Hanford,Kings County
+98,Kings County Sheriff's Department,Sheriff,County,Hanford,Kings County
+99,Lemoore Police Department,Police,Municipal,Lemoore,Kings County
+100,Clearlake Police Department,Police,Municipal,Clearlake,Lake County
+101,Lake County Sheriff’s Department,Sheriff,County,Lakeport,Lake County
+102,Lakeport Police Department,Police,Municipal,Lakeport,Lake County
+103,Lassen County Sheriff's Department,Sheriff,County,Susanville,Lassen County
+104,Inglewood Police Department,Police,Municipal,Inglewood,Los Angeles
+105,Alhambra Police Department,Police,Municipal,Alhambra,Los Angeles County
+106,Arcadia Police Department,Police,Municipal,Arcadia,Los Angeles County
+107,Azusa Police Department,Police,Municipal,Azusa,Los Angeles County
+108,Baldwin Park Police Department,Police,Municipal,Baldwin Park,Los Angeles County
+109,Bell Gardens Police Department,Police,Municipal,Bell Gardens,Los Angeles County
+110,Bell Police Department,Police,Municipal,Bell,Los Angeles County
+111,Beverly Hills Police Department,Police,Municipal,Beverly Hills,Los Angeles County
+112,Burbank Police Department,Police,Municipal,Burbank,Los Angeles County
+113,Cal Poly Pomona Police Department,Police,University,Pomona,Los Angeles County
+114,"California State University, Dominguez Hills University Police",Police,University,Carson,Los Angeles County
+115,"California State University, Long Beach Police Department",Police,University,Long Beach,Los Angeles County
+116,"California State University, Los Angeles Police Department",Police,University,Los Angeles,Los Angeles County
+117,"California State University, Northridge Department of Police Services",Police,University,Los Angeles,Los Angeles County
+118,Claremont Police Department,Police,Municipal,Claremont,Los Angeles County
+119,Covina Police Department,Police,Municipal,Covina,Los Angeles County
+120,Culver City Police Department,Police,Municipal,Culver City,Los Angeles County
+121,Culver City Police Department,Police,Municipal,Culver,Los Angeles County
+122,Downey Police Department,Police,Municipal,Downey,Los Angeles County
+123,El Monte Police Department,Police,Municipal,El Monte,Los Angeles County
+124,El Segundo Police Department,Police,Municipal,El Segundo,Los Angeles County
+125,Gardena Police Department,Police,Municipal,Gardena,Los Angeles County
+126,Glendale Police Department,Police,Municipal,Glendale,Los Angeles County
+127,Glendora Police Department,Police,Municipal,Glendora,Los Angeles County
+128,Hawaiian Gardens Police Department,Police,Municipal,Hawaiian Gardens,Los Angeles County
+129,Hawthorne Police Department,Police,Municipal,Hawthorne,Los Angeles County
+130,Hermosa Beach Police Department,Police,Municipal,Hermosa Beach,Los Angeles County
+131,Huntington Park Police Department,Police,Municipal,Huntington Park,Los Angeles County
+132,Inglewood Police Department,Police,Municipal,Inglewood,Los Angeles County
+133,Irwindale Police Department,Police,Municipal,Irwindale,Los Angeles County
+134,"La Cañada Flintridge, City of",Police,Municipal,La Cañada Flintridge,Los Angeles County
+135,La Verne Police Department,Police,Municipal,La Verne,Los Angeles County
+136,Lakewood Police Department,Police,Municipal,Lakewood,Los Angeles County
+137,Lancaster Police Department,Police,Municipal,Lancaster,Los Angeles County
+138,Long Beach Police Department,Police,Municipal,Long Beach,Los Angeles County
+139,Los Angeles City Park Rangers,Park Rangers,Municipal,Los Angeles,Los Angeles County
+140,Los Angeles County District Attorney's Office,District Attorney,County,Los Angeles,Los Angeles County
+141,Los Angeles County Metropolitan Transportation Authority Transit Security,Transit Police,County,Los Angeles,Los Angeles County
+142,Los Angeles County Sheriff's Department,Sheriff,County,Los Angeles,Los Angeles County
+143,Los Angeles County Sheriff's Department,Sheriff,County,Valencia,Los Angeles County
+144,Los Angeles County Sheriff's Department - Crescenta Valley Station,Sheriff,County,La Crescenta-Montrose,Los Angeles County
+145,Los Angeles County Sheriff's Department - Lomita Station,Sheriff,County,Lomita,Los Angeles County
+146,Los Angeles County Sheriff's Department - San Dimas,Sheriff,County,San Dimas,Los Angeles County
+147,Los Angeles County Sheriff's Department - Valley Station,Sheriff,County,Valencia,Los Angeles County
+148,Los Angeles County Sheriff's Department - Walnut-Diamond Bar Station,Sheriff,County,Walnut,Los Angeles County
+149,Los Angeles International Airport Police Department,Police,Municipal,Los Angeles,Los Angeles County
+150,Los Angeles Joint Regional Intelligence Center,Fusion Center,Regional,Norwalk,Los Angeles County
+151,Los Angeles Police Department,Police,Municipal,Los Angeles,Los Angeles County
+152,Los Angeles Port Police,Police,Port,Los Angeles,Los Angeles County
+153,Manhattan Beach Police Department,Police,Municipal,Manhattan Beach,Los Angeles County
+154,Monrovia Police Department,Police,Municipal,Monrovia,Los Angeles County
+155,Montebello Police Department,Police,Municipal,Montebello,Los Angeles County
+156,Monterey Park Police Department,Police,Municipal,Monterey Park,Los Angeles County
+157,Palos Verdes Estates Police Department,Police,Municipal,Palos Verdes Estates,Los Angeles County
+158,Palos Verdes Estates Police Department,Police,Municipal,Palos Verde Estates,Los Angeles County
+159,Pasadena Police Department,Police,Municipal,Pasadena,Los Angeles County
+160,Pico Rivera Police Department,Police,Municipal,Pico Rivera,Los Angeles County
+161,Pomona Police Department,Police,Municipal,Pomona,Los Angeles County
+162,Port of Los Angeles Police Department,Police,Municipal,Los Angeles,Los Angeles County
+163,Redondo Beach Police Department,Police,Municipal,Redondo Beach,Los Angeles County
+164,San Fernando Police Department,Police,Municipal,San Fernando,Los Angeles County
+165,San Gabriel Police Department,Police,Municipal,San Gabriel,Los Angeles County
+166,San Marino Police Department,Police,Municipal,San Marino,Los Angeles County
+167,Santa Monica Police Department,Police,Municipal,Santa Monica,Los Angeles County
+168,Sierra Madre Police Department,Police,County,Sierra Madre,Los Angeles County
+169,Signal Hill Police Department,Police,Municipal,Signal Hill,Los Angeles County
+170,South Gate Police Department,Police,Municipal,South Gate,Los Angeles County
+171,South Pasadena Police Department,Police,Municipal,South Pasadena,Los Angeles County
+172,Torrance Police Department,Police,Municipal,Torrance,Los Angeles County
+173,U.S. Customs and Border Protection - Los Angeles International Airport,Customs and Border Protection,Federal,Los Angeles,Los Angeles County
+174,University of California Los Angeles Police Department,Police,University,Los Angeles,Los Angeles County
+175,"University of California, Los Angeles Police Department",Police,University,Los Angeles,Los Angeles County
+176,University of Southern California Department of Public Safety,Police,University,Los Angeles,Los Angeles County
+177,Vernon Police Department,Police,Municipal,Vernon,Los Angeles County
+178,West Covina Police Department,Police,Municipal,West Covina,Los Angeles County
+179,Whittier Police Department,Police,Municipal,Whittier,Los Angeles County
+180,Chowchilla Police Department,Police,Municipal,Chowchilla,Madera County
+181,Madera County Sheriff's Department,Sheriff,County,Madera,Madera County
+182,Madera County Sheriff's Office,Sheriff,County,Madera,Madera County
+183,Madera Police Department,Police,Municipal,Madera,Madera County
+184,Belvedere Police Department,Police,Municipal,Belvedere,Marin County
+185,Central Marin Police Authority,Police,Municipal,Larkspur,Marin County
+186,Marin Community College District Police Department,Police,University,Kentfield,Marin County
+187,Marin County Sheriff's Department,Sheriff,County,San Rafael,Marin County
+188,Mill Valley Police Department,Police,Municipal,Mill Valley,Marin County
+189,Novato Police Department,Police,Municipal,Novato,Marin County
+190,San Rafael Police Department,Police,Municipal,San Rafael,Marin County
+191,Sausalito Police Department,Police,Municipal,Sausalito,Marin County
+192,Tiburon Police Department,Police,Municipal,Tiburon,Marin County
+193,Tiburon Police Department,Police,Municipal,Belvedere Tiburon,Marin County
+194,Fort Bragg Police Deparment,Police,Municipal,Fort Bragg,Mendocino County
+195,Fort Bragg Police Department,Police,Municipal,Fort Bragg,Mendocino County
+196,Mendocino County District Attorney,District Attorney,County,Ukiah,Mendocino County
+197,Mendocino County Sheriff's Department,Sheriff,County,Ukiah,Mendocino County
+198,Ukiah Police Department,Police,Municipal,Ukiah,Mendocino County
+199,Willits Police Department,Police,Municipal,Willits,Mendocino County
+200,Atwater Police Department,Police,Municipal,Atwater,Merced County
+201,Gustine Police Department,Police,Municipal,Gustine,Merced County
+202,Livingston Police Department,Police,Municipal,Livingston,Merced County
+203,Los Banos Police Department,Police,Municipal,Los Banos,Merced County
+204,Merced College Police Department,Police,University,Merced,Merced County
+205,Merced County Sheriff's Department,Sheriff,County,Merced,Merced County
+206,Merced Police Department,Police,Municipal,Merced,Merced County
+207,"University of California, Merced Police Department",Police,University,Merced,Merced County
+208,Modoc County Sheriff's Department,Sheriff,County,Alturas,Modoc County
+209,Mammoth Lakes Police Department,Police,Municipal,Mammoth Lakes,Mono County
+210,Mono County Sheriff's Department,Sheriff,County,Bridgeport,Mono County
+211,Mono County Sheriff's Office,Sheriff,County,Bridgeport,Mono County
+212,Salinas Police Department,Police,Municipal,Salinas,Monterey
+213,Cal State Monterey University Police Department,Police,University,Seaside,Monterey County
+214,"California State University, Monterey Bay Police Department",Police,University,Monterey,Monterey County
+215,Carmel Police Department,Police,Municipal,Carmel,Monterey County
+216,Carmel Police Department,Police,Municipal,Carmel By The Sea,Monterey County
+217,Greenfield Police Department,Police,Municipal,Greenfield,Monterey County
+218,Kings County Sheriff's Department,Sheriff,County,King City,Monterey County
+219,Marina Police Department,Police,Municipal,Marina,Monterey County
+220,Monterey County Sheriff's Department,Sheriff,County,Salinas,Monterey County
+221,Monterey Police Department,Police,Municipal,Monterey,Monterey County
+222,Pacific Grove Police Department,Police,Municipal,Pacific Grove,Monterey County
+223,Salinas Police Department,Police,Municipal,Salinas,Monterey County
+224,Sand City Police Department,Police,County,Sand City,Monterey County
+225,Seaside Police Department,Police,Municipal,Seaside,Monterey County
+226,Soledad Police Department,Police,Municipal,Soledad,Monterey County
+227,Soledad Police Department,Police,Municipal,Soledad,Montery County
+228,American Canyon Police Department,Police,Municipal,American Canyon,Napa County
+229,Calistoga Police Department,Police,Municipal,Calistoga,Napa County
+230,Napa County Sheriff's Department,Sheriff,County,Napa,Napa County
+231,Napa Police Department,Police,Municipal,Napa,Napa County
+232,St. Helena Police Department,Police,Municipal,Saint Helena,Napa County
+233,Grass Valley Police Department,Police,Municipal,Grass Valley,Nevada County
+234,Nevada City Police Department,Police,Municipal,Nevada City,Nevada County
+235,Nevada County Sheriff's Department,Sheriff,County,Nevada City,Nevada County
+236,Truckee Police Department,Police,Municipal,Truckee,Nevada County
+237,Anaheim Police Department,Police,Municipal,Anaheim,Orange County
+238,Brea Police Department,Police,Municipal,Brea,Orange County
+239,Buena Park Police Department,Police,Municipal,Buena Park,Orange County
+240,California State University Fullerton Police Department,Police,Municipal,Fullerton,Orange County
+241,Costa Mesa Police Department,Police,Municipal,Costa Mesa,Orange County
+242,Cypress Police Department,Police,Municipal,Cypress,Orange County
+243,Fountain Valley Police Department,Police,Municipal,Fountain Valley,Orange County
+244,Fullerton Police Department,Police,Municipal,Fullerton,Orange County
+245,Garden Grove Police Department,Police,Municipal,Garden Grove,Orange County
+246,Huntington Beach Police Department,Police,Municipal,Huntington Beach,Orange County
+247,Irvine Police Department,Police,Municipal,Irvine,Orange County
+248,La Habra Police Department,Police,Municipal,La Habra,Orange County
+249,La Palma Police Department,Police,Municipal,La Palma,Orange County
+250,Laguna Beach Police Department,Police,Municipal,Laguna Beach,Orange County
+251,Lake Forest Police Department,Police,Municipal,Lake Forest,Orange County
+252,Los Alamitos Police Department,Police,Municipal,Los Alamitos,Orange County
+253,Newport Beach Police Department,Police,Municipal,Newport Beach,Orange County
+254,Orange County District Attorney's Office,District Attorney,County,Santa Ana,Orange County
+255,Orange County Intelligence Assessment Center,Fusion Center,Statewide,Santa Ana,Orange County
+256,Orange County Sheriff's Department,Sheriff,County,Santa Ana,Orange County
+257,Orange County Sheriff’s Department,Sheriff,County,Santa Ana,Orange County
+258,Orange Police Department,Police,Municipal,Orange,Orange County
+259,Placentia Police Department,Police,Municipal,Placentia,Orange County
+260,Santa Ana Police Department,Police,Municipal,Santa Ana,Orange County
+261,Seal Beach Police Department,Police,Municipal,Seal Beach,Orange County
+262,Stanton Public Safety Services Department,Police,Municipal,Stanton,Orange County
+263,Tustin Police Department,Police,Municipal,Tustin,Orange County
+264,University of California Irvine Police Department,Police,University,Irvine,Orange County
+265,Westminster Police Department,Police,Municipal,Westminster,Orange County
+266,Auburn Police Department,Police,Municipal,Auburn,Placer County
+267,Lincoln Police Department,Police,Municipal,Lincoln,Placer County
+268,Placer County Sheriff's Department,Sheriff,County,Auburn,Placer County
+269,Placer County Sheriff's Department,Sheriff,County,Tahoe City,Placer County
+270,Placer County Sheriff's Department,Sheriff,County,North Auburn,Placer County
+271,Rocklin Police Department,Police,Municipal,Rocklin,Placer County
+272,Roseville Police Department,Police,Municipal,Roseville,Placer County
+273,Plumas County Sheriff's Department,Sheriff,County,Quincy,Plumas County
+274,Banning Police Department,Police,Municipal,Banning,Riverside County
+275,Beaumont Police Department,Police,Municipal,Beaumont,Riverside County
+276,Blythe Police Department,Police,Municipal,Blythe,Riverside County
+277,Cathedral City Police Department,Police,Municipal,Cathedral City,Riverside County
+278,Corona Police Department,Police,Municipal,Corona,Riverside County
+279,Desert Hot Springs Police Department,Police,Municipal,Desert Hot Springs,Riverside County
+280,Eastvale Police Department,Police,Municipal,Eastvale,Riverside County
+281,Hemet Police Department,Police,Municipal,Hemet,Riverside County
+282,Indio Police Department,Police,Municipal,Indio,Riverside County
+283,Menifee Police Department,Police,Municipal,Menifee,Riverside County
+284,Morongo Band of Mission Indians Tribal Police Department,Police,Tribal,Banning,Riverside County
+285,Murrieta Police Department,Police,Municipal,Murrieta,Riverside County
+286,Palm Springs Police Department,Police,Municipal,Palm Springs,Riverside County
+287,Riverside Community College District Police Department,Police,University,Riverside,Riverside County
+288,Riverside County Sheriff's Office,Sheriff,County,Riverside,Riverside County
+289,Riverside District Attorney Investigations,District Attorney,Judicial District,Riverside,Riverside County
+290,Riverside Police Department,Police,Municipal,Riverside,Riverside County
+291,"University of California, RIverside Police Department",Police,University,Riverside,Riverside County
+292,"University of California, Riverside Police Department",Police,University,Riverside,Riverside County
+293,California Department of Justice,State Police/Highway Patrol,Statewide,Sacramento,Sacramento County
+294,California Highway Patrol,State Police/Highway Patrol,Statewide,Sacramento,Sacramento County
+295,California State Threat Assessment Center,Fusion Center,Statewide,Mather,Sacramento County
+296,Central California Intelligence Center,Fusion Center,Regional,Sacramento,Sacramento County
+297,Citrus Heights Police Department,Police,Municipal,Citrus Heights,Sacramento County
+298,Elk Grove Police Department,Police,Municipal,Elk Grove,Sacramento County
+299,Folsom Police Department,Police,Municipal,Folsom,Sacramento County
+300,Galt Police Department,Police,Municipal,Galt,Sacramento County
+301,Los Rios Community College Police Department,Police,University,Sacramento,Sacramento County
+302,Los Rios Police Department,Police,University,Sacramento,Sacramento County
+303,Sacramento County Sheriff's Department,Sheriff,County,Sacramento,Sacramento County
+304,Sacramento Police Department,Police,Municipal,Sacramento,Sacramento County
+305,Sacramento State Police Department,Police,University,Sacramento,Sacramento County
+306,Hollister Police Department,Police,Municipal,Hollister,San Benito County
+307,Chino Police Department,Police,Municipal,Chino,San Bernardino
+308,Barstow Police Department,Police,Municipal,Barstow,San Bernardino County
+309,Chino Hills Police Department,Police,Municipal,Chino Hills,San Bernardino County
+310,Chino Police Department,Police,Municipal,Chino,San Bernardino County
+311,Colton Police Department,Police,Municipal,Colton,San Bernardino County
+312,Fontana Police Department,Police,Municipal,Fontana,San Bernardino County
+313,Montclair Police Department,Police,Municipal,Montclair,San Bernardino County
+314,Ontario Police Department,Police,Municipal,Ontario,San Bernardino County
+315,Redlands Police Department,Police,Municipal,Redlands,San Bernardino County
+316,Rialto Police Department,Police,Municipal,Rialto,San Bernardino County
+317,San Bernardino County Sheriff's Department,Sheriff,County,San Bernardino,San Bernardino County
+318,San Bernardino County Sheriff's Department,Sheriff,County,Baker,San Bernardino County
+319,San Bernardino Police Department,Police,Municipal,San Bernardino,San Bernardino County
+320,Snowline Joint Unified School District Police Department,Police,School District,Phelan,San Bernardino County
+321,Upland Police Department,Police,Municipal,Upland,San Bernardino County
+322,Victorville Police Department,Police,Municipal,Victorville,San Bernardino County
+323,California State University San Marcos Police Department,Police,University,San Marcos,San Diego County
+324,California State University San Marcos Police Department,Police,Municipal,,San Diego County
+325,Carlsbad Police Department,Police,Municipal,Carlsbad,San Diego County
+326,Chula Vista Police Department,Police,Municipal,Chula Vista,San Diego County
+327,Coronado Police Department,Police,Municipal,Coronado,San Diego County
+328,El Cajon Police Department,Police,Municipal,El Cajon,San Diego County
+329,El Cajon Police Department,Police,Municipal,El Jason,San Diego County
+330,Escondido Police Department,Police,Municipal,Escondido,San Diego County
+331,La Jolla Tribal Police Department,Police,Tribal,Pauma Valley,San Diego County
+332,La Mesa Police Department,Police,Municipal,La Mesa,San Diego County
+333,MiraCosta College Police Department,Police,University,Oceanside,San Diego County
+334,National City Police Department,Police,Municipal,National City,San Diego County
+335,Oceanside Police Department,Police,Municipal,Oceanside,San Diego County
+336,Palomar College Police Department,Police,University,San Marcos,San Diego County
+337,San Diego Community College District Police,Police,University,San Diego,San Diego County
+338,San Diego Community College Police Department,Police,University,San Diego,San Diego County
+339,San Diego County District Attorney’s Office,District Attorney,County,San Diego,San Diego County
+340,San Diego County Probation Department,Probation/Parole,County,San Diego,San Diego County
+341,San Diego County Sheriff's Department,Sheriff,County,San Diego,San Diego County
+342,San Diego County Sheriff’s Department,Sheriff,County,San Diego,San Diego County
+343,San Diego Harbor Police Department,Police,Municipal,San Diego,San Diego County
+344,San Diego Law Enforcement Coordination Center,Fusion Center,Regional,San Diego,San Diego County
+345,San Diego Police Department,Police,Municipal,San Diego,San Diego County
+346,San Diego State University Police Department,Police,University,San Diego,San Diego County
+347,San Diego Unified Police Department,Police,School District,San Diego,San Diego County
+348,Southwestern Community College Police Department,Police,University,Chula Vista,San Diego County
+349,Sycuan Tribal Police Department,Police,Tribal,El Cajon,San Diego County
+350,University of California San Diego Police Department,Police,University,San Diego,San Diego County
+351,University of California San Diego Transportation Services,Parking Enforcement,University,San Diego,San Diego County
+352,"University of California, San Diego Police Department",Police,University,San Diego,San Diego County
+353,San Francisco Police Department,Police,Municipal,San Francisco,San Francisco
+354,Northern California Regional Intelligence Center,Fusion Center,Regional,San Francisco,San Francisco County
+355,Presidio National Park Police,Park Rangers,Federal,San Francisco,San Francisco County
+356,San Francisco County Sheriff's Department,Sheriff,County,San Francisco,San Francisco County
+357,San Francisco District Attorney's Office,District Attorney,County,San Francisco,San Francisco County
+358,San Francisco Municipal Transit Authority,Transit Police,Municipal,San Francisco,San Francisco County
+359,San Francisco Police Department,Police,Municipal,San Francisco,San Francisco County
+360,San Francisco State University Police Department,Police,University,San Francisco,San Francisco County
+361,U.S. Customs and Border Protection - San Francisco International Airport,Customs and Border Protection,Federal,San Francisco,San Francisco County
+362,Escalon Police Department,Police,Municipal,Escalon,San Joaquin County
+363,Lathrop Police Department,Police,Municipal,Lathrop,San Joaquin County
+364,Lodi Police Department,Police,Municipal,Lodi,San Joaquin County
+365,Manteca Police Department,Police,Municipal,Manteca,San Joaquin County
+366,Ripon Police Department,Police,Municipal,Ripon,San Joaquin County
+367,San Joaquin County Sheriff's Office,Sheriff,County,French Camp,San Joaquin County
+368,San Joaquin County Sheriff's Office,Sheriff,County,Stockton,San Joaquin County
+369,Stockton Police Department,Police,Municipal,Stockton,San Joaquin County
+370,Tracy Police Department,Police,Municipal,Tracy,San Joaquin County
+371,Arroyo Grande Police Department,Police,County,Arroyo Grande,San Luis Obispo County
+372,Atascadero Police Department,Police,Municipal,Atascadero,San Luis Obispo County
+373,Cal Poly State University Police Department,Police,University,San Luis Obispo,San Luis Obispo County
+374,Cuesta College Police Department,Police,University,San Luis Obispo,San Luis Obispo County
+375,Grover Beach Police Department,Police,Municipal,Grover Beach,San Luis Obispo County
+376,Morro Bay Police Department,Police,Municipal,Morro Bay,San Luis Obispo County
+377,Paso Robles Police Department,Police,Municipal,Paso Robles,San Luis Obispo County
+378,Pismo Beach Police Department,Police,Municipal,Pismo Beach,San Luis Obispo County
+379,San Luis Obispo County Sheriff's Department,Sheriff,County,Oceano,San Luis Obispo County
+380,San Luis Obispo County Sheriff's Department,Sheriff,County,San Luis Obispo,San Luis Obispo County
+381,San Luis Obispo Police Department,Police,Municipal,San Luis Obispo,San Luis Obispo County
+382,Atherton Police Department,Police,Municipal,Atherton,San Mateo County
+383,Atherton Police Depatment,Police,Municipal,Atherton,San Mateo County
+384,Belmont Police Department,Police,Municipal,Belmont,San Mateo County
+385,Brisbane Police Department,Police,Municipal,Brisbane,San Mateo County
+386,Burlingame Police Department,Police,Municipal,Burlingame,San Mateo County
+387,Colma Police Department,Police,Municipal,Colma,San Mateo County
+388,Daly City Police Department,Police,Municipal,Daly City,San Mateo County
+389,East Palo Alto Police Department,Police,Municipal,East Palo Alto,San Mateo County
+390,Foster City Police Department,Police,Municipal,Foster City,San Mateo County
+391,Hillsborough Police Department,Police,Municipal,Hillsborough,San Mateo County
+392,Menlo Park Police Department,Police,Municipal,Menlo Park,San Mateo County
+393,Millbrae Police Department,Police,Municipal,Millbrae,San Mateo County
+394,Pacifica Police Department,Police,Municipal,Pacifica,San Mateo County
+395,Redwood City Police Department,Police,Municipal,Redwood City,San Mateo County
+396,San Bruno Police Department,Police,Municipal,San Bruno,San Mateo County
+397,San Bruno Police Depatment,Police,Municipal,San Bruno,San Mateo County
+398,San Mateo County Sheriff's Office,Sheriff,County,Redwood City,San Mateo County
+399,San Mateo County Sheriff's Office,Sheriff,County,Redwood,San Mateo County
+400,San Mateo Police Department,Police,Municipal,San Mateo,San Mateo County
+401,South San Francisco Police Department,Police,Municipal,South San Francisco,San Mateo County
+402,Lompoc Police Department,Police,Municipal,Lompoc,Santa Barbara County
+403,Santa Barbara County Sheriff's Department,Sheriff,County,Santa Barbara,Santa Barbara County
+404,Santa Barbara Police Department,Police,Municipal,Santa Barbara,Santa Barbara County
+405,Santa Maria Police Department,Police,Municipal,Santa Maria,Santa Barbara County
+406,Campbell Police Department,Police,Municipal,Campbell,Santa Clara County
+407,Foothill De Anza Police Department,Police,University,Los Altos,Santa Clara County
+408,Gilroy Police Department,Police,Municipal,Gilroy,Santa Clara County
+409,Los Altos Police Department,Police,Municipal,Los Altos,Santa Clara County
+410,Los Gatos Police Department,Police,Municipal,Los Gatos,Santa Clara County
+411,Los Gatos-Monte Sereno Police Department,Police,Municipal,Los Gatos,Santa Clara County
+412,Milpitas Police Department,Police,Municipal,Milpitas,Santa Clara County
+413,Morgan Hill Police Department,Police,Municipal,Morgan HIll,Santa Clara County
+414,Morgan Hill Police Department,Police,Municipal,Morgan Hill,Santa Clara County
+415,Mountain View Police Department,Police,Municipal,Mountain View,Santa Clara County
+416,Palo Alto Police Department,Police,Municipal,Palo Alto,Santa Clara County
+417,San Jose Evergreen Community College District Police Department,Police,University,San Jose,Santa Clara County
+418,San Jose Police Department,Police,Municipal,San Jose,Santa Clara County
+419,San Jose State University Police Department,Police,University,San Jose,Santa Clara County
+420,Santa Clara County Sheriff's Department,Sheriff,County,San Jose,Santa Clara County
+421,Santa Clara County Sheriff's Department - Cupertino,Sheriff,Municipal,Cupertino,Santa Clara County
+422,Santa Clara County Sheriff's Department - Saratoga,Sheriff,Municipal,Saratoga,Santa Clara County
+423,Santa Clara Police Department,Police,Municipal,Santa Clara,Santa Clara County
+424,Sunnyvale Department of Public Safety,Police,Municipal,Sunnyvale,Santa Clara County
+425,Sunnyvale Police Department,Police,Municipal,Sunnyvale,Santa Clara County
+426,U.S. Customs and Border Protection - San Jose International Airport,Customs and Border Protection,Federal,San Jose,Santa Clara County
+427,West Valley-Mission Community College District Police Department,Police,University,Saratoga,Santa Clara County
+428,Capitola Police Department,Police,Municipal,Capitola,Santa Cruz County
+429,Santa Cruz County Sheriff's Department,Sheriff,County,Santa Cruz,Santa Cruz County
+430,Santa Cruz Police Department,Police,Municipal,Santa Cruz,Santa Cruz County
+431,Scotts Valley Police Department,Police,Municipal,Scotts Valley,Santa Cruz County
+432,University of California Santa Cruz Police Department,Police,University,Santa Cruz,Santa Cruz County
+433,Watsonville Police Department,Police,Municipal,Watsonville,Santa Cruz County
+434,Anderson Police Department,Police,Municipal,Anderson,Shasta County
+435,Redding Police Department,Police,Municipal,Redding,Shasta County
+436,Shasta County Sheriff's Department,Sheriff,County,Redding,Shasta County
+437,U.S. National Park Service - Lassen Volcanic National Park,Park Rangers,Federal,Redding,Shasta County
+438,Sierra County Sheriff's Office,Sheriff,County,Downieville,Sierra County
+439,Mount Shasta Police Department,Police,Municipal,Mount Shasta,Siskiyou County
+440,Yreka Police Department,Police,Municipal,Yreka,Siskiyou County
+441,Benicia Police Department,Police,Municipal,Benicia,Solano County
+442,Dixon Police Department,Police,Municipal,Dixon,Solano County
+443,Fairfield Police Department,Police,Municipal,Fairfield,Solano County
+444,Rio Vista Police Department,Police,Municipal,Rio Vista,Solano County
+445,Solano Community College Police Department,Police,University,Fairfield,Solano County
+446,Solano County Sheriff's Department,Sheriff,County,Fairfield,Solano County
+447,Suisun City Police Department,Police,Municipal,Suisun City,Solano County
+448,Vacaville Police Department,Police,Municipal,Vacaville,Solano County
+449,Vallejo Police Department,Police,Municipal,Vallejo,Solano County
+450,Cloverdale Police Department,Police,Municipal,Cloverdale,Sonoma County
+451,Cotati Police Department,Police,Municipal,Cotati,Sonoma County
+452,Healdsburg Police Department,Police,Municipal,Healdsburg,Sonoma County
+453,Petaluma Police Department,Police,Municipal,Petaluma,Sonoma County
+454,Rohnert Park Department of Public Safety,Police,Municipal,Rohnert Park,Sonoma County
+455,Santa Rosa Police Department,Police,Municipal,Santa Rosa,Sonoma County
+456,Sebastopol Police Department,Police,Municipal,Sebastopol,Sonoma County
+457,Sonoma County Sheriff's Department,Sheriff,County,Santa Rosa,Sonoma County
+458,Sonoma Police Department,Police,Municipal,Sonoma,Sonoma County
+459,Sonoma State University,Police,University,Rohnert Park,Sonoma County
+460,Sonoma State University Police Department,Police,University,Rohnert Park,Sonoma County
+461,Windsor Police Department,Police,Municipal,Sonoma,Sonoma County
+462,Ceres Police Department,Police,Municipal,Ceres,Stanislaus County
+463,Modesto Police Department,Police,Municipal,Modesto,Stanislaus County
+464,Newman Police Department,Police,Municipal,Newman,Stanislaus County
+465,Oakdale Police Department,Police,Municipal,Oakdale,Stanislaus County
+466,Riverbank Police Services,Police,Municipal,Riverbank,Stanislaus County
+467,Stanislaus County Sheriff's Department,Sheriff,County,Modesto,Stanislaus County
+468,Stanislaus State Police Department,Police,University,Turlock,Stanislaus County
+469,Turlock Police Department,Police,Municipal,Turlock,Stanislaus County
+470,Sutter County Sheriff's Department,Sheriff,County,Yuba City,Sutter County
+471,Yuba City Police Department,Police,Municipal,Yuba City,Sutter County
+472,Corning Police Department,Police,Municipal,Corning,Tehama County
+473,Red Bluff Police Department,Police,Municipal,Red Bluff,Tehama County
+474,Tehama County Sheriff's Department,Sheriff,County,Red Bluff,Tehama County
+475,College of the Sequoias Police Department,Police,University,Visalia,Tulare County
+476,Dinuba Police Department,Police,Municipal,Dinuba,Tulare County
+477,Farmersville Police Department,Police,Municipal,Farmersville,Tulare County
+478,Porterville Police Department,Police,Municipal,Porterville,Tulare County
+479,Tulare County Sheriff's Department,Sheriff,County,Visalia,Tulare County
+480,Tulare Police Department,Police,Municipal,Tulare,Tulare County
+481,Tule River Tribal Police Department,Police,Tribal,Porterville,Tulare County
+482,Visalia Police Department,Police,Municipal,Visalia,Tulare County
+483,Woodlake Police Department,Police,Municipal,Woodlake,Tulare County
+484,Sonora Police Department,Police,Municipal,Sonora,Tuolumne County
+485,Tuolumne County Sheriff's Department,Sheriff,County,Sonora,Tuolumne County
+486,"California State University, Channel Islands Police Department",Police,University,Camarillo,Ventura County
+487,Oxnard Poiice Department,Police,Municipal,Oxnard,Ventura County
+488,Oxnard Police Department,Police,Municipal,Oxnard,Ventura County
+489,Port Hueneme Police Department,Police,Municipal,Port Hueneme,Ventura County
+490,Santa Paula Police Department,Police,Municipal,Santa Paula,Ventura County
+491,Simi Valley Police Department,Police,Municipal,Simi Valley,Ventura County
+492,Thousand Oaks Police Department,Police,Municipal,Thousand Oaks,Ventura County
+493,Ventura County Community College District Police Department,Police,University,Ventura,Ventura County
+494,Ventura County Sheriff's Department,Sheriff,County,Ventura,Ventura County
+495,Ventura County Sheriff's Department,Sheriff,Municipal,Moorpark,Ventura County
+496,Ventura Police Department,Police,Municipal,Ventura,Ventura County
+497,Los Angeles County Sheriff's Department - West Hollywood Station,Sheriff,Municipal,West Hollywood,West Hollywood
+498,Davis Police Department,Police,Municipal,Davis,Yolo County
+499,"Universty of Californa, Davis Police Department",Police,University,Davis,Yolo County
+500,West Sacramento Police Department,Police,Municipal,West Sacramento,Yolo County
+501,Winters Police Department,Police,Municipal,Winters,Yolo County
+502,Woodland Police Department,Police,Municipal,Woodland,Yolo County
+503,Yolo County Sheriff's Department,Sheriff,County,Woodland,Yolo County
+504,Marysville Police Department,Police,Municipal,Marysville,Yuba County
+505,Yuba County Sheriff's Department,Sheriff,County,Marysville,Yuba County
+506,Hermosa Beach Police Department,Police,Municipal,Hermosa Beach,
+507,Manhattan Beach Police Department,Police,Municipal,Manhattan Beach,
+508,Santa Clara County District Attorney's Office,DIstrict Attorney,County,,

@@ -1,0 +1,16 @@
+loc_id,county_name,city_name,state,land_area
+L001,Humboldt County,Eureka,CA,3568.0
+L002,Humboldt County,McKinleyville,CA,3568.0
+L003,Humboldt County,Unincorporated,CA,3568.0
+L004,Humboldt County,Westhaven-Moonstone,CA,3568.0
+L005,Humboldt County,Willow Creek,CA,3568.0
+L006,Orange County,Costa Mesa,CA,792.9
+L007,Orange County,Garden Grove,CA,792.9
+L008,Orange County,Irvine,CA,792.9
+L009,Orange County,Newport Beach,CA,792.9
+L010,Orange County,Tustin,CA,792.9
+L011,Riverside County,Moreno Valley,CA,7209.3
+L012,Riverside County,Palm Desert,CA,7209.3
+L013,Riverside County,Rancho Mirage,CA,7209.3
+L014,Riverside County,Riverside,CA,7209.3
+L015,Riverside County,Unincorporated,CA,7209.3

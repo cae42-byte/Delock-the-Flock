@@ -1,0 +1,16 @@
+employee_num,first_name,last_name,hiredate,empl_role
+E001,Carla,Esparza,2025-02-23,admin
+E002,Katie,Quinn,2022-07-04,admin
+E003,Brynna,Robbins,2025-01-20,admin
+E004,Zen,Godinez,2022-06-16,analyst
+E005,Yeti,Esparza,2023-10-18,analyst
+E006,JC,Reyes,2025-02-17,analyst
+E007,Jason,Duvall,2023-03-01,analyst
+E008,Lucia,Caminos,2023-04-24,reviewer
+E009,Trevor,Phillips,2023-01-25,reviewer
+E010,Franklin,Clinton,2024-10-04,reviewer
+E011,Nico,Bellic,2022-12-23,reviewer
+E012,Franklin,Saint,2025-10-18,reviewer
+E013,Aiden,Lynch,2023-09-16,reviewer
+E014,Shelly,Duvall,2023-11-01,reviewer
+E015,Lara,Croft,2023-12-08,reviewer

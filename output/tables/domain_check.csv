@@ -1,0 +1,92 @@
+table,column,physical_domain,longest,fits
+law_enforcement_agency,agency_num,char(5),5.0,yes
+law_enforcement_agency,agency_name,varchar2(80),41.0,yes
+law_enforcement_agency,agency_state,char(2),2.0,yes
+law_agency_phone,agency_num,char(5),5.0,yes
+law_agency_phone,agency_phone,varchar2(15),12.0,yes
+location,loc_id,char(4),4.0,yes
+location,county_name,varchar2(30),16.0,yes
+location,city_name,varchar2(40),19.0,yes
+location,state,char(2),2.0,yes
+location,land_area,"number(8,1)",6.0,yes
+camera,map_node_num,varchar2(12),11.0,yes
+camera,latitude,"number(9,6)",9.0,yes
+camera,longitude,"number(9,6)",11.0,yes
+camera,manufacturer,varchar2(40),18.0,yes
+camera,operator,varchar2(100),28.0,yes
+camera,direction,varchar2(60),3.0,yes
+camera,mount,varchar2(20),,all null
+camera,zone,varchar2(20),7.0,yes
+camera,date_mapped,date,10.0,yes
+camera,record_status,varchar2(10),7.0,yes
+camera,agency_num,char(5),5.0,yes
+camera,loc_id,char(4),4.0,yes
+plate_scan,record_num,char(8),8.0,yes
+plate_scan,license_plate,varchar2(8),7.0,yes
+plate_scan,scan_time,date,16.0,yes
+plate_scan,vehicle_make,varchar2(20),9.0,yes
+plate_scan,vehicle_color,varchar2(15),6.0,yes
+plate_scan,image_link,varchar2(300),38.0,yes
+plate_scan,verification_status,varchar2(10),8.0,yes
+plate_scan,record_type,,11.0,not in dictionary
+plate_scan,map_node_num,,11.0,not in dictionary
+plate_scan,agency_num,char(5),5.0,yes
+tier,tier_name,char(1),1.0,yes
+tier,monthly_price,"number(6,2)",5.0,yes
+tier,query_scope,varchar2(20),13.0,yes
+tier,max_jurisdiction,number(3),2.0,yes
+subscription,sub_num,char(4),4.0,yes
+subscription,start_date,date,10.0,yes
+subscription,renewal_date,date,10.0,yes
+subscription,end_date,date,10.0,yes
+subscription,tier_name,char(1),1.0,yes
+jurisdiction,sub_num,char(4),4.0,yes
+jurisdiction,jurisdiction,varchar2(30),21.0,yes
+client_flock,client_id,,4.0,not in dictionary
+client_flock,date_joined,,10.0,not in dictionary
+client_flock,client_type,,12.0,not in dictionary
+client_flock,username,,10.0,not in dictionary
+client_flock,drivers_license,,8.0,not in dictionary
+client_flock,free_trial_used,,1.0,not in dictionary
+client_flock,sub_num,,4.0,not in dictionary
+individual_client,client_id,char(4),4.0,yes
+individual_client,first_name,,7.0,not in dictionary
+individual_client,last_name,,8.0,not in dictionary
+organization_client,client_id,,4.0,not in dictionary
+organization_client,org_name,,41.0,not in dictionary
+client_email,client_id,char(4),4.0,yes
+client_email,client_email,varchar2(80),28.0,yes
+client_phone,client_id,char(4),4.0,yes
+client_phone,client_phone,varchar2(15),12.0,yes
+query,query_num,char(8),8.0,yes
+query,query_time,date,16.0,yes
+query,query_type,varchar2(20),12.0,yes
+query,stated_reason,varchar2(200),32.0,yes
+query,case_number,varchar2(30),20.0,yes
+query,search_scope,varchar2(20),9.0,yes
+query,record_status,varchar2(10),8.0,yes
+query,client_id,char(4),4.0,yes
+query_plate,record_num,char(8),8.0,yes
+query_plate,query_num,char(8),8.0,yes
+camera_query,map_node_num,varchar2(12),11.0,yes
+camera_query,query_num,char(8),8.0,yes
+audit_log,log_entry_num,char(10),10.0,yes
+audit_log,log_type,,6.0,not in dictionary
+audit_log,log_time,,16.0,not in dictionary
+audit_log,details,varchar2(400),24.0,yes
+audit_log,query_num,char(8),8.0,yes
+employee,employee_num,,4.0,not in dictionary
+employee,first_name,,8.0,not in dictionary
+employee,last_name,,8.0,not in dictionary
+employee,hiredate,date,10.0,yes
+employee,empl_role,,8.0,not in dictionary
+sighting,sighting_num,char(8),8.0,yes
+sighting,submitted_time,date,16.0,yes
+sighting,latitude,"number(9,6)",9.0,yes
+sighting,longitude,"number(9,6)",11.0,yes
+sighting,description,varchar2(400),30.0,yes
+sighting,verification_status,varchar2(10),8.0,yes
+sighting,date_viewed,date,10.0,yes
+sighting,map_node_num,varchar2(12),11.0,yes
+sighting,employee_num,,4.0,not in dictionary
+sighting,client_id,char(4),4.0,yes

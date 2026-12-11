@@ -1,0 +1,21 @@
+map_node_num,latitude,longitude,manufacturer,operator,direction,mount,zone,date_mapped,record_status,agency_num,loc_id
+14104300426,40.797967,-124.14495,Flock Safety,,,,traffic,2025-05-04,active,,L001
+14250413867,40.956114,-124.111586,Flock Safety,,,,traffic,2025-06-13,active,,L002
+12894247747,40.786233,-124.114771,Flock Safety,,,,,2026-02-19,active,,L003
+14106280902,41.03204,-124.110903,Flock Safety,,330,,traffic,2026-09-09,removed,,L004
+13984753601,40.938606,-123.628351,Flock Safety,,,,traffic,2024-02-06,active,,L005
+13403243661,33.631022,-117.925289,Flock Safety,Costa Mesa Police Department,,,traffic,2024-05-29,active,A0241,L006
+13451834378,33.777754,-118.010974,Flock Safety,,,,,2026-04-30,active,,L007
+12611255902,33.648271,-117.745081,Flock Safety,Irvine Police Department,,,traffic,2026-09-07,active,A0247,L008
+14084919501,33.615834,-117.900817,Flock Safety,,,,traffic,2024-09-14,active,,L009
+14021377001,33.592414,-117.865278,Flock Safety,,,,traffic,2024-11-18,active,,L009
+13040459678,33.6985,-117.826688,Motorola Solutions,,,,traffic,2026-06-17,active,,L010
+13040459680,33.696267,-117.828361,Motorola Solutions,Tustin Police Department,,,traffic,2025-03-13,active,A0263,L010
+13040459660,33.700356,-117.831023,Motorola Solutions,Tustin Police Department,,,traffic,2024-10-09,active,A0263,L010
+13153923929,33.909934,-117.209066,Flock Safety,,,,,2026-05-05,active,,L011
+13409885564,33.89122,-117.206055,Flock Safety,,,,,2024-09-22,active,,L011
+13148569035,33.721673,-116.391178,Flock Safety,,,,,2025-02-27,removed,,L012
+14020539801,33.717933,-116.38311,Flock Safety,,,,traffic,2025-10-27,active,,L012
+13352149901,33.774595,-116.449345,Flock Safety,,,,traffic,2025-07-22,active,,L013
+12464835546,33.94619,-117.392504,Flock Safety,,,,traffic,2024-03-29,active,,L014
+12981355677,33.53362,-117.055621,Flock Safety,,,,,2024-01-29,active,,L015

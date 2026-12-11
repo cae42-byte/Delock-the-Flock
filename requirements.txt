@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy
+matplotlib
+geopandas>=0.14
+pyogrio
+jupyterlab
